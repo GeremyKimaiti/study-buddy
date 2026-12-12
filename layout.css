@@ -1,0 +1,15 @@
+body.laptop #app{max-width:none;width:100%;padding:28px 28px 40px 260px}
+body.laptop #app>section{max-width:1000px;margin:0 auto}
+body.laptop .tab:not(#home){max-width:720px!important}
+body.laptop #home.on{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;align-items:start}
+body.laptop #home>.top,body.laptop #home>.week{grid-column:1/-1}
+body.laptop .week{max-width:560px}
+body.laptop .photos{grid-template-columns:repeat(4,1fr)}
+body.laptop nav{left:0;top:0;bottom:0;transform:none;width:224px;max-width:none;flex-direction:column;justify-content:flex-start;gap:6px;padding:24px 12px;border-top:0;border-right:1px solid var(--ln)}
+body.laptop nav:before{content:"ASCEND";font-weight:900;letter-spacing:5px;font-size:20px;padding:4px 14px 22px;background:linear-gradient(90deg,var(--blue),var(--cy));-webkit-background-clip:text;color:transparent}
+body.laptop nav button{flex:none;flex-direction:row;justify-content:flex-start;gap:12px;font-size:14px;padding:12px 14px;border-radius:12px}
+body.laptop nav button.on{background:var(--s2);border:1px solid var(--ln)}
+body.laptop nav button:hover{background:#0a1530}
+body.portrait #app{max-width:480px;border-left:1px solid var(--ln);border-right:1px solid var(--ln);box-shadow:0 0 90px #2f6bff22}
+#vt{position:fixed;top:12px;right:14px;z-index:40;background:var(--s2);border:1px solid var(--ln);color:var(--tx);font-size:12px;font-weight:700;padding:8px 14px;border-radius:99px;cursor:pointer}
+#vt:hover{border-color:var(--cy)}
