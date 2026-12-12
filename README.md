@@ -1,10 +1,14 @@
-# Study Buddy
-Streamlit study app: quizzes, blurting, Pomodoro, saved progress.
+# ASCEND
 
-## Setup
-1. Free Supabase project -> SQL editor -> run `schema.sql`. (Auth settings: turn off email confirmation for easy testing.)
-2. Free Gemini key at aistudio.google.com.
-3. Local: copy `.streamlit/secrets.toml.example` to `.streamlit/secrets.toml`, fill in, then `pip install -r requirements.txt` and `streamlit run app.py`.
-4. Deploy: share.streamlit.io -> pick this repo -> add the same 4 values under Secrets.
+Ranked self-improvement app. Log sleep, exercise, diet and study, keep your streak, upload weekly progress photos, and climb from Dust to Eclipse.
 
-Never commit real keys. Practice links go to openly licensed OpenStax material.
+## Run
+```
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+## Deploy
+share.streamlit.io -> pick this repo -> main file `app.py`.
+
+Data is saved in your browser (localStorage). No keys or database needed.

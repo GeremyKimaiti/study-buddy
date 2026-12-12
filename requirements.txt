@@ -1,4 +1,1 @@
 streamlit
-supabase
-pypdf
-requests
